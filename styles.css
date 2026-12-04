@@ -1041,83 +1041,47 @@ blockquote {
   display: inline;
 }
 
-/* ---------- Banner: tienda completa ---------- */
+/* ---------- Banner: combo tienda completa ---------- */
 
 .promo {
   position: relative;
   display: grid;
-  grid-template-columns: 1.25fr 0.9fr auto;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
   align-items: center;
-  gap: 32px;
-  min-height: 300px;
-  padding: 40px clamp(28px, 5vw, 64px);
+  gap: clamp(28px, 4vw, 56px);
+  padding: clamp(28px, 4.5vw, 56px);
   overflow: hidden;
-  border-radius: 44px;
+  border-radius: 40px;
   background:
-    linear-gradient(100deg, rgba(44, 29, 66, 0.96) 0%, rgba(104, 70, 150, 0.9) 48%, rgba(212, 140, 40, 0.88) 100%),
+    linear-gradient(100deg, rgba(44, 29, 66, 0.97) 0%, rgba(83, 53, 120, 0.93) 55%, rgba(104, 70, 150, 0.86) 100%),
     url("assets/img/banner-tienda.webp") center / cover no-repeat,
     var(--purple-900);
   color: var(--white);
   isolation: isolate;
 }
 
-.promo__copy {
-  position: relative;
-  z-index: 1;
+/* Brillo ámbar decorativo */
+.promo::after {
+  content: "";
+  position: absolute;
+  right: -120px;
+  bottom: -160px;
+  z-index: -1;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(244, 178, 63, 0.45), transparent 65%);
 }
 
-.promo h2 {
-  max-width: 20ch;
-  color: var(--white);
-  font-size: clamp(1.6rem, 2.8vw, 2.3rem);
-  line-height: 1.15;
+.promo :focus-visible {
+  outline-color: var(--amber);
 }
-
-.promo__list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px 22px;
-  margin-top: 20px;
-}
-
-.promo__list li {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  color: var(--white);
-  font-size: 13.5px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
-.promo__list .icon {
-  color: var(--amber);
-  font-size: 16px;
-}
-
-.promo__img {
-  position: relative;
-  align-self: end;
-  justify-self: center;
-  width: 100%;
-  max-width: 340px;
-  margin-bottom: -40px;
-}
-
-.promo__photo {
-  width: 100%;
-  height: auto;
-  filter: drop-shadow(0 22px 24px rgba(0, 0, 0, 0.35));
-}
-
-/* Etiqueta superior */
 
 .promo__badge {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  margin-bottom: 14px;
+  margin-bottom: 16px;
   padding: 4px 14px 4px 4px;
   border: 1px solid rgba(255, 255, 255, 0.28);
   border-radius: 99px;
@@ -1125,8 +1089,6 @@ blockquote {
   color: var(--white);
   font-size: 13px;
   font-weight: 600;
-  -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
 }
 
 .promo__badge span {
@@ -1140,135 +1102,274 @@ blockquote {
   text-transform: uppercase;
 }
 
-/* Franja de la oferta, estilo cupón */
-
-.promo__deal {
-  position: relative;
-  max-width: 520px;
-  margin-top: 22px;
-  padding: 14px 18px;
-  border: 1.5px dashed rgba(244, 178, 63, 0.75);
-  border-radius: 14px;
-  background: rgba(27, 20, 36, 0.35);
+.promo h2 {
+  max-width: 17ch;
+  color: var(--white);
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  line-height: 1.12;
 }
 
-.promo__deal p {
-  color: rgba(255, 255, 255, 0.88);
-  font-size: 15px;
-  line-height: 1.5;
-}
-
-.promo__deal strong {
+.promo__accent {
   color: var(--amber);
 }
 
-.promo__deal small {
-  display: block;
-  margin-top: 4px;
-  color: rgba(255, 255, 255, 0.6);
-  font-size: 12px;
+.promo__lead {
+  max-width: 46ch;
+  margin-top: 16px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 15.5px;
+  line-height: 1.6;
 }
 
-/* Sello giratorio con el descuento */
-
-.promo__seal {
-  position: absolute;
-  top: -6px;
-  right: -14px;
-  display: grid;
-  place-items: center;
-  width: 124px;
-  height: 124px;
-  border-radius: 50%;
-  background: var(--amber);
-  color: var(--ink);
-  box-shadow: 0 16px 30px -14px rgba(0, 0, 0, 0.5);
-  transform: rotate(-8deg);
-}
-
-.promo__seal-ring {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  animation: seal-spin 16s linear infinite;
-}
-
-.promo__seal-ring text {
-  fill: var(--ink);
-  font-size: 10.5px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-}
-
-.promo__seal-core {
+.promo__perks {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  width: 74px;
-  height: 74px;
-  justify-content: center;
-  border-radius: 50%;
-  background: var(--purple-900);
-  color: var(--amber);
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  line-height: 1;
+  gap: 10px;
+  margin-top: 24px;
 }
 
-.promo__seal-core small {
-  margin-bottom: 2px;
-  color: rgba(255, 255, 255, 0.75);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-@keyframes seal-spin {
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-.promo__cta {
-  position: relative;
-  z-index: 1;
-  display: inline-flex;
+.promo__perks li {
+  display: flex;
   align-items: center;
   gap: 10px;
-  min-height: 56px;
-  padding: 0 28px;
-  border-radius: 999px;
-  background: var(--white);
-  color: var(--purple-900);
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  text-decoration: none;
-  white-space: nowrap;
-  box-shadow: 0 16px 30px -18px rgba(0, 0, 0, 0.5);
-  transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease);
+  color: var(--white);
+  font-size: 14.5px;
+  font-weight: 500;
 }
 
-.promo__cta .icon {
-  font-size: 20px;
+.promo__perks .icon {
+  display: grid;
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  padding: 6px;
+  border-radius: 9px;
+  background: rgba(244, 178, 63, 0.16);
+  color: var(--amber);
+}
+
+/* Tarjeta del combo */
+
+.combo {
+  position: relative;
+  padding: 22px;
+  border-radius: 26px;
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.55);
+}
+
+.combo__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.combo__kicker {
+  color: var(--purple);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.combo h3 {
+  margin-top: 2px;
+  font-size: 1.35rem;
+}
+
+.combo__items {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.combo__item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* Signo "+" entre productos */
+.combo__item + .combo__item::before {
+  content: "+";
+  position: absolute;
+  top: 34px;
+  left: -10px;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--purple);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  transform: translateX(-50%);
+}
+
+.combo__thumb {
+  position: relative;
+  aspect-ratio: 1;
+  margin-bottom: 6px;
+  border-radius: 14px;
+  background: var(--tint);
+}
+
+.combo__thumb img {
+  position: absolute;
+  inset: 8px;
+  width: calc(100% - 16px);
+  height: calc(100% - 16px);
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.combo__thumb b {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  padding: 1px 7px;
+  border-radius: 99px;
+  background: var(--ink);
+  color: var(--white);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.combo__name {
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.combo__price {
+  color: var(--muted);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.combo__total {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--line-strong);
+}
+
+.combo__was {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.combo__was s {
+  margin-left: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+.combo__now {
+  color: var(--purple);
+  font-size: clamp(1.9rem, 3vw, 2.3rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.combo__save {
+  padding: 6px 12px;
+  border-radius: 99px;
+  background: var(--green-soft);
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.combo__actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.combo__actions .btn {
+  flex: 1;
+  min-height: 50px;
+}
+
+.combo__alt {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--purple);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.combo__alt .icon {
   transition: transform 0.25s var(--ease-out);
 }
 
-.promo__cta:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 20px 34px -18px rgba(0, 0, 0, 0.55);
+.combo__alt:hover .icon {
+  transform: translateX(3px);
 }
 
-.promo__cta:hover .icon {
-  transform: translate(3px, -3px);
+.combo :focus-visible {
+  outline-color: var(--purple);
 }
 
-.promo :focus-visible {
-  outline-color: var(--amber);
+@media (max-width: 1024px) {
+  .promo {
+    grid-template-columns: 1fr;
+  }
+
+  .promo h2 {
+    max-width: 22ch;
+  }
+}
+
+@media (max-width: 600px) {
+  .promo {
+    padding: 28px 18px 18px;
+    border-radius: 28px;
+  }
+
+  .combo {
+    padding: 16px;
+  }
+
+  .combo__items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 12px;
+  }
+
+  .combo__item:nth-child(odd)::before {
+    display: none;
+  }
+
+  .combo__actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .combo__alt {
+    justify-content: center;
+    min-height: 40px;
+  }
 }
 
 /* ---------- Secciones ---------- */
@@ -2571,28 +2672,9 @@ blockquote {
 
 
 
-  .promo {
-    grid-template-columns: 1fr auto;
-    grid-template-areas:
-      "copy img"
-      "cta img";
-    gap: 24px 20px;
-    border-radius: 32px;
-  }
 
-  .promo__copy {
-    grid-area: copy;
-  }
 
-  .promo__img {
-    grid-area: img;
-    max-width: 260px;
-  }
 
-  .promo__cta {
-    grid-area: cta;
-    justify-self: start;
-  }
 
   .v2-proj-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -2929,37 +3011,10 @@ blockquote {
 
 
 
-  .promo {
-    grid-template-columns: 1fr;
-    grid-template-areas:
-      "copy"
-      "cta"
-      "img";
-    padding: 32px 24px 0;
-    border-radius: 28px;
-  }
 
-  .promo__img {
-    max-width: 240px;
-    margin-bottom: -24px;
-  }
 
-  .promo__seal {
-    right: -18px;
-    width: 100px;
-    height: 100px;
-  }
 
-  .promo__seal-core {
-    width: 60px;
-    height: 60px;
-    font-size: 18px;
-  }
 
-  .promo__cta {
-    justify-self: stretch;
-    justify-content: center;
-  }
 
   .quote-form {
     padding: 20px;

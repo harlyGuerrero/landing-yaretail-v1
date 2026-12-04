@@ -600,36 +600,65 @@
     </section> -->
 
     <!-- BANNER: TIENDA COMPLETA -->
+    <!-- COMBO
+         ⚠ COMBO DE EJEMPLO: productos, cantidades, precios y descuento son de muestra.
+         Reemplázalos por un combo real antes de publicar. -->
     <section class="section section--tight" aria-labelledby="banner-title">
       <div class="container">
         <div class="promo">
           <div class="promo__copy">
-            <!-- ⚠ PROMO DE EJEMPLO: ajusta descuento, beneficios y vigencia antes de publicar. -->
-            <p class="promo__badge"><span>Promo</span> Pack apertura de tienda</p>
-            <h2 id="banner-title">¿Abres o renuevas tu tienda? Te la equipamos completa.</h2>
-            <ul class="promo__list">
-              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Góndolas</li>
-              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Módulos</li>
-              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Cajas de pago</li>
-              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Verduleros</li>
-              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Lockers</li>
+            <p class="promo__badge"><span>Combo</span> Todo en un solo pedido</p>
+            <h2 id="banner-title">¿Abres o renuevas tu tienda? <span class="promo__accent">Llévate el combo completo.</span></h2>
+            <p class="promo__lead">Compra góndolas, caja de pago, verdulero y canastas juntos y paga menos que por separado. Te lo enviamos listo para armar.</p>
+            <ul class="promo__perks">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg> Compra directa, sin proyecto</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg> Envío a Lima y provincias</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> Garantía incluida</li>
             </ul>
-            <div class="promo__deal">
-              <p><strong>Hasta 15% de descuento</strong> equipando tu tienda completa <span aria-hidden="true">+</span> <strong>instalación gratis en Lima</strong></p>
-              <small>Válido hasta el 31 de diciembre · Sujeto a evaluación del proyecto</small>
-            </div>
           </div>
-          <div class="promo__img">
-            <img class="promo__photo" src="assets/img/cut-caja-pago.webp" alt="" width="700" height="512" loading="lazy" decoding="async">
-            <div class="promo__seal" aria-hidden="true">
-              <svg class="promo__seal-ring" viewBox="0 0 120 120">
-                <defs><path id="seal-path" d="M60 60 m-46 0 a46 46 0 1 1 92 0 a46 46 0 1 1 -92 0"/></defs>
-                <text><textPath href="#seal-path">PACK APERTURA • PACK APERTURA • </textPath></text>
-              </svg>
-              <span class="promo__seal-core"><small>hasta</small>-15%</span>
+
+          <article class="combo" aria-labelledby="combo-title">
+            <header class="combo__head">
+              <div>
+                <p class="combo__kicker">Combo recomendado</p>
+                <h3 id="combo-title">Combo Minimarket</h3>
+              </div>
+              <span class="promo-tag promo-tag--lg">-12%</span>
+            </header>
+            <ul class="combo__items">
+                <li class="combo__item">
+                  <span class="combo__thumb"><img src="assets/img/hi-gondola-central-metalica.jpg" alt="" width="900" height="900" loading="lazy" decoding="async"><b>×2</b></span>
+                  <span class="combo__name">Góndola central metálica</span>
+                  <span class="combo__price">S/ 1,578</span>
+                </li>
+                <li class="combo__item">
+                  <span class="combo__thumb"><img src="assets/img/hi-modulo-de-pago-En-L.jpg" alt="" width="900" height="900" loading="lazy" decoding="async"><b>×1</b></span>
+                  <span class="combo__name">Módulo de pago en L</span>
+                  <span class="combo__price">S/ 1,899</span>
+                </li>
+                <li class="combo__item">
+                  <span class="combo__thumb"><img src="assets/img/hi-verdulero-3-x-4.jpg" alt="" width="900" height="900" loading="lazy" decoding="async"><b>×1</b></span>
+                  <span class="combo__name">Verdulero 3 × 4</span>
+                  <span class="combo__price">S/ 389</span>
+                </li>
+                <li class="combo__item">
+                  <span class="combo__thumb"><img src="assets/img/hi-canastas-con-Asas-de-metal.jpg" alt="" width="900" height="900" loading="lazy" decoding="async"><b>×10</b></span>
+                  <span class="combo__name">Canastas con asas</span>
+                  <span class="combo__price">S/ 450</span>
+                </li>
+            </ul>
+            <div class="combo__total">
+              <div>
+                <p class="combo__was">Por separado <s>S/ 4,316</s></p>
+                <p class="combo__now"><span class="sr-only">Precio del combo: </span>S/ 3,799</p>
+              </div>
+              <span class="combo__save">Ahorras S/ 517</span>
             </div>
-          </div>
-          <a class="promo__cta" href="#cotizar" data-quote="Pack apertura de tienda (promoción)">Quiero mi pack <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            <div class="combo__actions">
+              <a class="btn btn--whatsapp" href="https://wa.me/51938991265?text=Hola%20Ya%21%20Retail%2C%20quiero%20el%20Combo%20Minimarket%20%282%20g%C3%B3ndolas%20centrales%2C%201%20m%C3%B3dulo%20de%20pago%20en%20L%2C%201%20verdulero%203%C3%974%20y%2010%20canastas%29%20a%20S%2F%203%2C799.%20%C2%BFTienen%20stock%3F" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Pedir este combo<span class="sr-only"> por WhatsApp (abre en otra pestaña)</span></a>
+              <a class="combo__alt" href="#productos">Armar mi propio combo <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
