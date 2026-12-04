@@ -137,6 +137,7 @@
       <nav class="nav" id="nav" aria-label="Navegación principal">
         <ul class="nav__list">
           <li><a href="#productos">Productos</a></li>
+          <li><a href="#ofertas">Ofertas</a></li>
           <li><a href="#proyectos">Proyectos</a></li>
           <li><a href="#proceso">Cómo trabajamos</a></li>
           <li><a href="#faq">Preguntas</a></li>
@@ -217,34 +218,150 @@
     <section class="section section--tight" id="negocios" aria-labelledby="biz-title">
       <div class="container">
         <div class="v2-sec-head reveal">
-          <h2 id="biz-title">Equipamiento según tu negocio</h2>
+          <div class="v2-sec-head__titles">
+            <p class="eyebrow">Por tipo de negocio</p>
+            <h2 id="biz-title">Equipamiento según <span class="hl">tu negocio</span></h2>
+          </div>
+          <div class="slider-controls" aria-label="Controles del carrusel">
+            <button class="slider-btn" type="button" data-slider-pause aria-pressed="false" aria-label="Pausar carrusel"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M8 5v14M16 5v14"/><path class="i-play" d="M7 4.5v15l12-7.5z"/></svg></button>
+            <button class="slider-btn" type="button" data-slider-prev aria-controls="biz-track" aria-label="Categoría anterior"><svg class="icon" aria-hidden="true" style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button>
+            <button class="slider-btn" type="button" data-slider-next aria-controls="biz-track" aria-label="Categoría siguiente"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
         </div>
-        <ul class="biz-grid">
-          <li class="biz-card biz-card--purple">
-            <div class="biz-card__copy">
-              <h3>Minimarkets</h3>
-              <p>Góndolas, verduleros y cajas de pago para cada pasillo.</p>
-            </div>
-            <button class="biz-card__cta" type="button" data-business="Minimarket" aria-label="Cotizar para mi minimarket">Cotizar <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></button>
-            <img class="biz-card__img" src="assets/img/cut-gondola-metalica.webp" alt="" width="478" height="700" loading="lazy" decoding="async">
+        <div class="biz-slider" data-slider aria-roledescription="carrusel" aria-label="Categorías por tipo de negocio" role="region">
+          <ul class="biz-track" id="biz-track" tabindex="0">
+          <li class="biz-slide" role="group" aria-roledescription="diapositiva" aria-label="1 de 9: Minimarkets">
+            <article class="biz-tile biz-tile--lilac">
+              <span class="biz-tile__num" aria-hidden="true">01</span>
+              <div class="biz-tile__media"><img src="assets/img/hi-gondola-central-metalica.jpg" alt="Góndola central metálica blanca" width="400" height="300" loading="lazy" decoding="async"></div>
+              <div class="biz-tile__body">
+                <h3><a class="biz-tile__link" href="https://yaretail.com.pe/product-category/gondolas-metalicas/gondolas-para-minimarket/" target="_blank" rel="noopener">Minimarkets<span class="sr-only"> (ver productos, abre en otra pestaña)</span></a></h3>
+                <p>Góndolas, verduleros y cajas de pago</p>
+                <div class="biz-tile__foot">
+                  <button class="biz-tile__cta" type="button" data-business="Minimarket" aria-label="Cotizar para mi minimarket">Cotizar</button>
+                  <span class="biz-tile__go" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+                </div>
+              </div>
+            </article>
           </li>
-          <li class="biz-card biz-card--amber">
-            <div class="biz-card__copy">
-              <h3>Farmacias</h3>
-              <p>Módulos de atención con casilleros y vitrinas a medida.</p>
-            </div>
-            <button class="biz-card__cta" type="button" data-business="Farmacia" aria-label="Cotizar para mi farmacia">Cotizar <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></button>
-            <img class="biz-card__img" src="assets/img/cut-modulo-farmacia.webp" alt="" width="697" height="700" loading="lazy" decoding="async">
+          <li class="biz-slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 9: Supermercados">
+            <article class="biz-tile biz-tile--amber">
+              <span class="biz-tile__num" aria-hidden="true">02</span>
+              <div class="biz-tile__media"><img src="assets/img/hi-modulo-de-pago-En-L.jpg" alt="Módulo de pago en L blanco y fucsia" width="400" height="300" loading="lazy" decoding="async"></div>
+              <div class="biz-tile__body">
+                <h3><a class="biz-tile__link" href="https://yaretail.com.pe/product-category/gondolas-metalicas/gondolas-para-supermercado/" target="_blank" rel="noopener">Supermercados<span class="sr-only"> (ver productos, abre en otra pestaña)</span></a></h3>
+                <p>Check out y góndolas autoservicio</p>
+                <div class="biz-tile__foot">
+                  <button class="biz-tile__cta" type="button" data-business="Supermercado" aria-label="Cotizar para mi supermercado">Cotizar</button>
+                  <span class="biz-tile__go" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+                </div>
+              </div>
+            </article>
           </li>
-          <li class="biz-card biz-card--lilac">
-            <div class="biz-card__copy">
-              <h3>Ferreterías</h3>
-              <p>Paneles ranurados con ganchos y bandejas para exhibir.</p>
-            </div>
-            <button class="biz-card__cta" type="button" data-business="Ferretería" aria-label="Cotizar para mi ferretería">Cotizar <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></button>
-            <img class="biz-card__img" src="assets/img/cut-modulo-ganchos.webp" alt="" width="545" height="700" loading="lazy" decoding="async">
+          <li class="biz-slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 9: Farmacias">
+            <article class="biz-tile biz-tile--mint">
+              <span class="biz-tile__num" aria-hidden="true">03</span>
+              <div class="biz-tile__media"><img src="assets/img/hi-modulo-de-atencion-Con-bandejas.jpg" alt="Módulo de atención con bandejas" width="400" height="300" loading="lazy" decoding="async"></div>
+              <div class="biz-tile__body">
+                <h3><a class="biz-tile__link" href="https://yaretail.com.pe/product-category/gondolas-metalicas/gondolas-para-farmacias/" target="_blank" rel="noopener">Farmacias<span class="sr-only"> (ver productos, abre en otra pestaña)</span></a></h3>
+                <p>Módulos de atención y vitrinas</p>
+                <div class="biz-tile__foot">
+                  <button class="biz-tile__cta" type="button" data-business="Farmacia" aria-label="Cotizar para mi farmacia">Cotizar</button>
+                  <span class="biz-tile__go" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+                </div>
+              </div>
+            </article>
           </li>
-        </ul>
+          <li class="biz-slide" role="group" aria-roledescription="diapositiva" aria-label="4 de 9: Ferreterías">
+            <article class="biz-tile biz-tile--sand">
+              <span class="biz-tile__num" aria-hidden="true">04</span>
+              <div class="biz-tile__media"><img src="assets/img/modulo-ganchos.jpg" alt="Módulo con panel ranurado y ganchos" width="400" height="300" loading="lazy" decoding="async"></div>
+              <div class="biz-tile__body">
+                <h3><a class="biz-tile__link" href="https://yaretail.com.pe/product-category/gondolas-metalicas/gondolas-para-ferreterias/" target="_blank" rel="noopener">Ferreterías<span class="sr-only"> (ver productos, abre en otra pestaña)</span></a></h3>
+                <p>Paneles ranurados con ganchos</p>
+                <div class="biz-tile__foot">
+                  <button class="biz-tile__cta" type="button" data-business="Ferretería" aria-label="Cotizar para mi ferretería">Cotizar</button>
+                  <span class="biz-tile__go" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="biz-slide" role="group" aria-roledescription="diapositiva" aria-label="5 de 9: Licorerías">
+            <article class="biz-tile biz-tile--amber">
+              <span class="biz-tile__num" aria-hidden="true">05</span>
+              <div class="biz-tile__media"><img src="assets/img/cat-licoreria.jpg" alt="Estantería de madera para licores con iluminación" width="400" height="300" loading="lazy" decoding="async"></div>
+              <div class="biz-tile__body">
+                <h3><a class="biz-tile__link" href="https://yaretail.com.pe/product-category/gondolas-de-melamina/gondolas-para-licorerias/" target="_blank" rel="noopener">Licorerías<span class="sr-only"> (ver productos, abre en otra pestaña)</span></a></h3>
+                <p>Estanterías para vinos y botellas</p>
+                <div class="biz-tile__foot">
+                  <button class="biz-tile__cta" type="button" data-business="Licorería" aria-label="Cotizar para mi licorería">Cotizar</button>
+                  <span class="biz-tile__go" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="biz-slide" role="group" aria-roledescription="diapositiva" aria-label="6 de 9: Fruterías">
+            <article class="biz-tile biz-tile--lilac">
+              <span class="biz-tile__num" aria-hidden="true">06</span>
+              <div class="biz-tile__media"><img src="assets/img/hi-verdulero-3-x-4.jpg" alt="Verdulero de madera con cajas inclinadas" width="400" height="300" loading="lazy" decoding="async"></div>
+              <div class="biz-tile__body">
+                <h3><a class="biz-tile__link" href="https://yaretail.com.pe/product-category/verduleros-y-fruteros/" target="_blank" rel="noopener">Fruterías<span class="sr-only"> (ver productos, abre en otra pestaña)</span></a></h3>
+                <p>Verduleros y fruteros inclinados</p>
+                <div class="biz-tile__foot">
+                  <button class="biz-tile__cta" type="button" data-business="Frutería / Verdulería" aria-label="Cotizar para mi frutería">Cotizar</button>
+                  <span class="biz-tile__go" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="biz-slide" role="group" aria-roledescription="diapositiva" aria-label="7 de 9: Tiendas de ropa">
+            <article class="biz-tile biz-tile--amber">
+              <span class="biz-tile__num" aria-hidden="true">07</span>
+              <div class="biz-tile__media"><img src="assets/img/cat-estructuras.jpg" alt="Rack metálico para colgar ropa con repisas" width="400" height="300" loading="lazy" decoding="async"></div>
+              <div class="biz-tile__body">
+                <h3><a class="biz-tile__link" href="https://yaretail.com.pe/product-category/estructuras-metalicas/estanterias-para-ropa/" target="_blank" rel="noopener">Tiendas de ropa<span class="sr-only"> (ver productos, abre en otra pestaña)</span></a></h3>
+                <p>Racks y estanterías para ropa</p>
+                <div class="biz-tile__foot">
+                  <button class="biz-tile__cta" type="button" data-business="Tienda de ropa" aria-label="Cotizar para mi tienda de ropa">Cotizar</button>
+                  <span class="biz-tile__go" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="biz-slide" role="group" aria-roledescription="diapositiva" aria-label="8 de 9: Cosmética">
+            <article class="biz-tile biz-tile--mint">
+              <span class="biz-tile__num" aria-hidden="true">08</span>
+              <div class="biz-tile__media"><img src="assets/img/hi-gondola-Barril-isla-de-melamina.jpg" alt="Góndola isla tipo barril de melamina" width="400" height="300" loading="lazy" decoding="async"></div>
+              <div class="biz-tile__body">
+                <h3><a class="biz-tile__link" href="https://yaretail.com.pe/product-category/gondolas-de-melamina/gondolas-para-cosmetica/" target="_blank" rel="noopener">Cosmética<span class="sr-only"> (ver productos, abre en otra pestaña)</span></a></h3>
+                <p>Góndolas de melamina e islas</p>
+                <div class="biz-tile__foot">
+                  <button class="biz-tile__cta" type="button" data-business="Cosmética" aria-label="Cotizar para mi tienda de cosmética">Cotizar</button>
+                  <span class="biz-tile__go" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="biz-slide" role="group" aria-roledescription="diapositiva" aria-label="9 de 9: Colegios y empresas">
+            <article class="biz-tile biz-tile--sand">
+              <span class="biz-tile__num" aria-hidden="true">09</span>
+              <div class="biz-tile__media"><img src="assets/img/hi-locker-metalico-de-3-x-3-puertas.jpg" alt="Locker metálico de nueve puertas" width="400" height="300" loading="lazy" decoding="async"></div>
+              <div class="biz-tile__body">
+                <h3><a class="biz-tile__link" href="https://yaretail.com.pe/product-category/lockers-metalicos/" target="_blank" rel="noopener">Colegios y empresas<span class="sr-only"> (ver productos, abre en otra pestaña)</span></a></h3>
+                <p>Lockers metálicos de seguridad</p>
+                <div class="biz-tile__foot">
+                  <button class="biz-tile__cta" type="button" data-business="Colegio / Empresa" aria-label="Cotizar para mi colegio o empresa">Cotizar</button>
+                  <span class="biz-tile__go" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+                </div>
+              </div>
+            </article>
+          </li>
+          </ul>
+          <div class="slider-progress" aria-hidden="true">
+            <span class="slider-progress__count"><b data-slider-current>01</b> / <span data-slider-total>09</span></span>
+            <span class="slider-progress__bar"><span class="slider-progress__thumb" data-slider-thumb></span></span>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -252,7 +369,10 @@
     <section class="section" id="productos" aria-labelledby="prod-title">
       <div class="container">
         <div class="v2-sec-head reveal">
-          <h2 id="prod-title">Todo para equipar tu tienda</h2>
+          <div class="v2-sec-head__titles">
+            <p class="eyebrow">Catálogo</p>
+            <h2 id="prod-title">Todo para equipar <span class="hl">tu tienda</span></h2>
+          </div>
           <a class="link-arrow" href="https://yaretail.com.pe/tienda/" target="_blank" rel="noopener">Ver tienda completa <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only">(abre en otra pestaña)</span></a>
         </div>
         <ul class="v2-prod-grid">
@@ -264,7 +384,10 @@
             <div class="v2-pcard__body">
               <h3 class="v2-pcard__name">Módulos de atención</h3>
               <p class="v2-pcard__price"><span>Desde</span> S/ 2,699</p>
-              <button class="btn btn--outline btn--block" type="button" data-quote="Módulo de atención" aria-label="Cotizar módulos de atención">Cotizar</button>
+              <div class="v2-pcard__actions">
+                <a class="btn btn--whatsapp" href="https://wa.me/51938991265?text=Hola%20Ya%21%20Retail%2C%20quiero%20cotizar%3A%20M%C3%B3dulos%20de%20atenci%C3%B3n%20%28desde%20S%2F%202%2C699%29.%20%C2%BFMe%20pueden%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener" aria-label="Cotizar módulos de atención por WhatsApp (abre en otra pestaña)"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Cotizar por WhatsApp</a>
+                <a class="v2-pcard__more" href="https://yaretail.com.pe/product-category/modulos-de-atencion/" target="_blank" rel="noopener">Ver producto<span class="sr-only">: módulos de atención (abre en otra pestaña)</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </div>
             </div>
           </li>
           <li class="v2-pcard">
@@ -274,7 +397,10 @@
             <div class="v2-pcard__body">
               <h3 class="v2-pcard__name">Góndolas metálicas</h3>
               <p class="v2-pcard__price"><span>Desde</span> S/ 789</p>
-              <button class="btn btn--outline btn--block" type="button" data-quote="Góndola metálica" aria-label="Cotizar góndolas metálicas">Cotizar</button>
+              <div class="v2-pcard__actions">
+                <a class="btn btn--whatsapp" href="https://wa.me/51938991265?text=Hola%20Ya%21%20Retail%2C%20quiero%20cotizar%3A%20G%C3%B3ndolas%20met%C3%A1licas%20%28desde%20S%2F%20789%29.%20%C2%BFMe%20pueden%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener" aria-label="Cotizar góndolas metálicas por WhatsApp (abre en otra pestaña)"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Cotizar por WhatsApp</a>
+                <a class="v2-pcard__more" href="https://yaretail.com.pe/product-category/gondolas-metalicas/" target="_blank" rel="noopener">Ver producto<span class="sr-only">: góndolas metálicas (abre en otra pestaña)</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </div>
             </div>
           </li>
           <li class="v2-pcard">
@@ -284,7 +410,10 @@
             <div class="v2-pcard__body">
               <h3 class="v2-pcard__name">Góndolas de melamina</h3>
               <p class="v2-pcard__price"><span>Desde</span> S/ 729</p>
-              <button class="btn btn--outline btn--block" type="button" data-quote="Góndola de melamina" aria-label="Cotizar góndolas de melamina">Cotizar</button>
+              <div class="v2-pcard__actions">
+                <a class="btn btn--whatsapp" href="https://wa.me/51938991265?text=Hola%20Ya%21%20Retail%2C%20quiero%20cotizar%3A%20G%C3%B3ndolas%20de%20melamina%20%28desde%20S%2F%20729%29.%20%C2%BFMe%20pueden%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener" aria-label="Cotizar góndolas de melamina por WhatsApp (abre en otra pestaña)"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Cotizar por WhatsApp</a>
+                <a class="v2-pcard__more" href="https://yaretail.com.pe/product-category/gondolas-de-melamina/" target="_blank" rel="noopener">Ver producto<span class="sr-only">: góndolas de melamina (abre en otra pestaña)</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </div>
             </div>
           </li>
           <li class="v2-pcard">
@@ -294,7 +423,10 @@
             <div class="v2-pcard__body">
               <h3 class="v2-pcard__name">Cajas de pago</h3>
               <p class="v2-pcard__price"><span>Desde</span> S/ 1,899</p>
-              <button class="btn btn--outline btn--block" type="button" data-quote="Caja de pago" aria-label="Cotizar cajas de pago">Cotizar</button>
+              <div class="v2-pcard__actions">
+                <a class="btn btn--whatsapp" href="https://wa.me/51938991265?text=Hola%20Ya%21%20Retail%2C%20quiero%20cotizar%3A%20Cajas%20de%20pago%20%28desde%20S%2F%201%2C899%29.%20%C2%BFMe%20pueden%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener" aria-label="Cotizar cajas de pago por WhatsApp (abre en otra pestaña)"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Cotizar por WhatsApp</a>
+                <a class="v2-pcard__more" href="https://yaretail.com.pe/product-category/check-out-cajas-de-pago/" target="_blank" rel="noopener">Ver producto<span class="sr-only">: cajas de pago (abre en otra pestaña)</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </div>
             </div>
           </li>
           <li class="v2-pcard">
@@ -304,7 +436,10 @@
             <div class="v2-pcard__body">
               <h3 class="v2-pcard__name">Verduleros y fruteros</h3>
               <p class="v2-pcard__price"><span>Desde</span> S/ 389</p>
-              <button class="btn btn--outline btn--block" type="button" data-quote="Verdulero o frutero" aria-label="Cotizar verduleros y fruteros">Cotizar</button>
+              <div class="v2-pcard__actions">
+                <a class="btn btn--whatsapp" href="https://wa.me/51938991265?text=Hola%20Ya%21%20Retail%2C%20quiero%20cotizar%3A%20Verduleros%20y%20fruteros%20%28desde%20S%2F%20389%29.%20%C2%BFMe%20pueden%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener" aria-label="Cotizar verduleros y fruteros por WhatsApp (abre en otra pestaña)"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Cotizar por WhatsApp</a>
+                <a class="v2-pcard__more" href="https://yaretail.com.pe/product-category/verduleros-y-fruteros/" target="_blank" rel="noopener">Ver producto<span class="sr-only">: verduleros y fruteros (abre en otra pestaña)</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </div>
             </div>
           </li>
           <li class="v2-pcard">
@@ -314,7 +449,10 @@
             <div class="v2-pcard__body">
               <h3 class="v2-pcard__name">Lockers y accesorios</h3>
               <p class="v2-pcard__price"><span>Accesorios desde</span> S/ 65</p>
-              <button class="btn btn--outline btn--block" type="button" data-quote="Lockers y accesorios" aria-label="Cotizar lockers y accesorios">Cotizar</button>
+              <div class="v2-pcard__actions">
+                <a class="btn btn--whatsapp" href="https://wa.me/51938991265?text=Hola%20Ya%21%20Retail%2C%20quiero%20cotizar%3A%20Lockers%20y%20accesorios%20%28accesorios%20desde%20S%2F%2065%29.%20%C2%BFMe%20pueden%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener" aria-label="Cotizar lockers y accesorios por WhatsApp (abre en otra pestaña)"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Cotizar por WhatsApp</a>
+                <a class="v2-pcard__more" href="https://yaretail.com.pe/product-category/lockers-metalicos/" target="_blank" rel="noopener">Ver producto<span class="sr-only">: lockers y accesorios (abre en otra pestaña)</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </div>
             </div>
           </li>
         </ul>
@@ -322,29 +460,121 @@
       </div>
     </section>
 
-    <!-- A MEDIDA -->
-    <section class="v2-custom" aria-labelledby="custom-title">
-      <div class="v2-custom__inner">
-        <figure class="v2-custom__fig">
-          <img src="assets/img/proj-3-800.webp" alt="Tienda equipada a medida con estanterías de pared y góndolas" width="800" height="800" loading="lazy" decoding="async">
-        </figure>
-        <div class="v2-custom__copy">
-          <h2 id="custom-title" class="reveal">¿Tu espacio no encaja en un estándar? Lo fabricamos a medida.</h2>
-          <ul class="v2-custom__list">
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Diseño según tu distribución</li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Fabricación nacional</li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Instalación coordinada</li>
-          </ul>
-          <a class="btn btn--amber" href="#cotizar">Cuéntanos tu proyecto <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <!-- PROMOCIONES
+         ⚠ DATOS DE EJEMPLO: reemplaza productos, precios, descuentos y la fecha
+         de fin (data-deadline) por las promociones reales antes de publicar. -->
+    <section class="section promos" id="ofertas" aria-labelledby="promos-title">
+      <div class="container">
+        <div class="v2-sec-head reveal">
+          <div class="v2-sec-head__titles">
+            <p class="eyebrow">Promociones</p>
+            <h2 id="promos-title">Ofertas de la <span class="hl">semana</span></h2>
+            <p class="promos__lead">Precios especiales por tiempo limitado o hasta agotar stock.</p>
+          </div>
+          <div class="countdown" data-deadline="2026-12-31T23:59:59-05:00" role="timer" aria-label="Tiempo restante de las ofertas">
+            <span class="countdown__label">Terminan en</span>
+            <span class="countdown__units">
+              <span><b data-cd="d">00</b><small>días</small></span>
+              <span><b data-cd="h">00</b><small>horas</small></span>
+              <span><b data-cd="m">00</b><small>min</small></span>
+              <span><b data-cd="s">00</b><small>seg</small></span>
+            </span>
+          </div>
         </div>
+
+        <div class="promos__grid">
+          <article class="promo-feature">
+            <div class="promo-feature__top">
+              <span class="promo-feature__kicker">Oferta destacada</span>
+              <span class="promo-tag promo-tag--lg">-20%</span>
+            </div>
+            <div class="promo-feature__media">
+              <img src="assets/img/hi-gondola-central-metalica.jpg" alt="Góndola central metálica blanca con cuatro niveles" width="900" height="900" loading="lazy" decoding="async">
+            </div>
+            <h3 class="promo-feature__name">Góndola central metálica</h3>
+            <p class="promo-price promo-price--lg"><s><span class="sr-only">Antes </span>S/ 989</s> <strong><span class="sr-only">Ahora </span>S/ 789</strong></p>
+            <ul class="promo-feature__perks">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Stock disponible</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg> Envío a todo el Perú</li>
+            </ul>
+            <div class="promo-feature__actions">
+              <a class="btn btn--amber" href="https://yaretail.com.pe/product-category/gondolas-metalicas/gondolas-centrales/" target="_blank" rel="noopener">Comprar ahora<span class="sr-only"> (abre en otra pestaña)</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="btn btn--ghost-white" href="https://wa.me/51938991265?text=Hola%20Ya%21%20Retail%2C%20quiero%20la%20oferta%3A%20G%C3%B3ndola%20central%20met%C3%A1lica%20a%20S%2F%20789.%20%C2%BFTienen%20stock%3F" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Pedir por WhatsApp<span class="sr-only"> (abre en otra pestaña)</span></a>
+            </div>
+          </article>
+
+          <ul class="promos__list">
+          <li class="promo-card">
+            <div class="promo-card__media">
+              <span class="promo-tag">-17%</span>
+              <img src="assets/img/hi-modulo-de-pago-En-L.jpg" alt="Módulo de pago en L blanco y fucsia" width="900" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="promo-card__body">
+              <h3 class="promo-card__name">Módulo de pago en L</h3>
+              <p class="promo-price"><s><span class="sr-only">Antes </span>S/ 2,299</s> <strong><span class="sr-only">Ahora </span>S/ 1,899</strong></p>
+              <div class="promo-card__actions">
+                <a class="btn btn--primary btn--sm" href="https://yaretail.com.pe/product-category/check-out-cajas-de-pago/" target="_blank" rel="noopener">Comprar<span class="sr-only"> módulo de pago en l (abre en otra pestaña)</span></a>
+                <a class="promo-wa" href="https://wa.me/51938991265?text=Hola%20Ya%21%20Retail%2C%20quiero%20la%20oferta%3A%20M%C3%B3dulo%20de%20pago%20en%20L%20a%20S%2F%201%2C899.%20%C2%BFTienen%20stock%3F" target="_blank" rel="noopener" aria-label="Pedir módulo de pago en l por WhatsApp (abre en otra pestaña)"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+              </div>
+            </div>
+          </li>
+          <li class="promo-card">
+            <div class="promo-card__media">
+              <span class="promo-tag">-15%</span>
+              <img src="assets/img/hi-verdulero-3-x-4.jpg" alt="Verdulero de madera con doce cajas inclinadas" width="900" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="promo-card__body">
+              <h3 class="promo-card__name">Verdulero 3 × 4</h3>
+              <p class="promo-price"><s><span class="sr-only">Antes </span>S/ 459</s> <strong><span class="sr-only">Ahora </span>S/ 389</strong></p>
+              <div class="promo-card__actions">
+                <a class="btn btn--primary btn--sm" href="https://yaretail.com.pe/product-category/verduleros-y-fruteros/" target="_blank" rel="noopener">Comprar<span class="sr-only"> verdulero 3 × 4 (abre en otra pestaña)</span></a>
+                <a class="promo-wa" href="https://wa.me/51938991265?text=Hola%20Ya%21%20Retail%2C%20quiero%20la%20oferta%3A%20Verdulero%203%20%C3%97%204%20a%20S%2F%20389.%20%C2%BFTienen%20stock%3F" target="_blank" rel="noopener" aria-label="Pedir verdulero 3 × 4 por WhatsApp (abre en otra pestaña)"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+              </div>
+            </div>
+          </li>
+          <li class="promo-card">
+            <div class="promo-card__media">
+              <span class="promo-tag">-22%</span>
+              <img src="assets/img/hi-canastas-con-Asas-de-metal.jpg" alt="Canasta de compras metálica con asas" width="900" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="promo-card__body">
+              <h3 class="promo-card__name">Canasta con asas de metal</h3>
+              <p class="promo-price"><s><span class="sr-only">Antes </span>S/ 45</s> <strong><span class="sr-only">Ahora </span>S/ 35</strong></p>
+              <div class="promo-card__actions">
+                <a class="btn btn--primary btn--sm" href="https://yaretail.com.pe/product-category/canastas-y-coches-metalicos/" target="_blank" rel="noopener">Comprar<span class="sr-only"> canasta con asas de metal (abre en otra pestaña)</span></a>
+                <a class="promo-wa" href="https://wa.me/51938991265?text=Hola%20Ya%21%20Retail%2C%20quiero%20la%20oferta%3A%20Canasta%20con%20asas%20de%20metal%20a%20S%2F%2035.%20%C2%BFTienen%20stock%3F" target="_blank" rel="noopener" aria-label="Pedir canasta con asas de metal por WhatsApp (abre en otra pestaña)"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+              </div>
+            </div>
+          </li>
+          <li class="promo-card">
+            <div class="promo-card__media">
+              <span class="promo-tag">-16%</span>
+              <img src="assets/img/hi-locker-metalico-de-3-x-3-puertas.jpg" alt="Locker metálico de nueve puertas" width="900" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="promo-card__body">
+              <h3 class="promo-card__name">Locker metálico 3 × 3</h3>
+              <p class="promo-price"><s><span class="sr-only">Antes </span>S/ 1,290</s> <strong><span class="sr-only">Ahora </span>S/ 1,090</strong></p>
+              <div class="promo-card__actions">
+                <a class="btn btn--primary btn--sm" href="https://yaretail.com.pe/product-category/lockers-metalicos/" target="_blank" rel="noopener">Comprar<span class="sr-only"> locker metálico 3 × 3 (abre en otra pestaña)</span></a>
+                <a class="promo-wa" href="https://wa.me/51938991265?text=Hola%20Ya%21%20Retail%2C%20quiero%20la%20oferta%3A%20Locker%20met%C3%A1lico%203%20%C3%97%203%20a%20S%2F%201%2C090.%20%C2%BFTienen%20stock%3F" target="_blank" rel="noopener" aria-label="Pedir locker metálico 3 × 3 por WhatsApp (abre en otra pestaña)"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+              </div>
+            </div>
+          </li>
+          </ul>
+        </div>
+
+        <p class="promos__note">Válido hasta la fecha indicada o hasta agotar stock. <a href="#cotizar">¿Necesitas algo a medida? Cuéntanos tu proyecto</a></p>
       </div>
     </section>
 
     <!-- PROYECTOS -->
-    <section class="section section--tint" id="proyectos" aria-labelledby="proj-title">
+    <!-- <section class="section section--tint" id="proyectos" aria-labelledby="proj-title">
       <div class="container">
         <div class="v2-sec-head reveal">
-          <h2 id="proj-title">Proyectos reales</h2>
+          <div class="v2-sec-head__titles">
+            <p class="eyebrow">Nuestro trabajo</p>
+            <h2 id="proj-title">Proyectos <span class="hl">reales</span></h2>
+          </div>
         </div>
         <ul class="v2-proj-grid">
           <li class="v2-proj">
@@ -367,13 +597,15 @@
           </li>
         </ul>
       </div>
-    </section>
+    </section> -->
 
     <!-- BANNER: TIENDA COMPLETA -->
     <section class="section section--tight" aria-labelledby="banner-title">
       <div class="container">
         <div class="promo">
           <div class="promo__copy">
+            <!-- ⚠ PROMO DE EJEMPLO: ajusta descuento, beneficios y vigencia antes de publicar. -->
+            <p class="promo__badge"><span>Promo</span> Pack apertura de tienda</p>
             <h2 id="banner-title">¿Abres o renuevas tu tienda? Te la equipamos completa.</h2>
             <ul class="promo__list">
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Góndolas</li>
@@ -382,9 +614,22 @@
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Verduleros</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Lockers</li>
             </ul>
+            <div class="promo__deal">
+              <p><strong>Hasta 15% de descuento</strong> equipando tu tienda completa <span aria-hidden="true">+</span> <strong>instalación gratis en Lima</strong></p>
+              <small>Válido hasta el 31 de diciembre · Sujeto a evaluación del proyecto</small>
+            </div>
           </div>
-          <img class="promo__img" src="assets/img/cut-caja-pago.webp" alt="" width="700" height="512" loading="lazy" decoding="async">
-          <a class="promo__cta" href="#cotizar">Cotiza tu proyecto <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          <div class="promo__img">
+            <img class="promo__photo" src="assets/img/cut-caja-pago.webp" alt="" width="700" height="512" loading="lazy" decoding="async">
+            <div class="promo__seal" aria-hidden="true">
+              <svg class="promo__seal-ring" viewBox="0 0 120 120">
+                <defs><path id="seal-path" d="M60 60 m-46 0 a46 46 0 1 1 92 0 a46 46 0 1 1 -92 0"/></defs>
+                <text><textPath href="#seal-path">PACK APERTURA • PACK APERTURA • </textPath></text>
+              </svg>
+              <span class="promo__seal-core"><small>hasta</small>-15%</span>
+            </div>
+          </div>
+          <a class="promo__cta" href="#cotizar" data-quote="Pack apertura de tienda (promoción)">Quiero mi pack <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
         </div>
       </div>
     </section>
@@ -393,7 +638,10 @@
     <!-- <section class="section" id="proceso" aria-labelledby="process-title">
       <div class="container">
         <div class="v2-sec-head v2-sec-head--center reveal">
-          <h2 id="process-title">De la idea a tu tienda</h2>
+          <div class="v2-sec-head__titles">
+            <p class="eyebrow">Cómo trabajamos</p>
+            <h2 id="process-title">De la idea a <span class="hl">tu tienda</span></h2>
+          </div>
         </div>
         <ol class="v2-steps">
           <li class="v2-step"><span class="v2-step__num" aria-hidden="true">1</span><div><strong>Conversamos</strong><p>Nos cuentas qué vendes y cuánto espacio tienes, por WhatsApp o en tu local.</p></div></li>
@@ -410,16 +658,43 @@
     <!-- CLIENTES + TESTIMONIOS -->
     <section class="section section--tint" aria-labelledby="clients-title">
       <div class="container">
-        <h2 id="clients-title" class="v2-clients-title reveal">Tiendas que ya equipamos</h2>
-        <ul class="v2-clients">
-          <li><img src="assets/img/clients/HUALMARKET.png" alt="Hualmarket" width="486" height="189" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/clients/LA-ESQUINA-DE-CHANCAY.png" alt="La Esquina de Chancay" width="467" height="286" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/clients/MARKET-SARITA.png" alt="Market Sarita" width="466" height="286" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/clients/MAXITIENDA.png" alt="Maxitienda" width="476" height="286" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/clients/RAISTORE.png" alt="Raistore" width="286" height="286" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/clients/TICO-MARKET.png" alt="Tico Market" width="436" height="286" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/clients/VICTORIA.png" alt="Victoria" width="486" height="214" loading="lazy" decoding="async"></li>
-        </ul>
+        <div class="v2-sec-head clients-head reveal">
+          <div class="v2-sec-head__titles">
+            <p class="eyebrow">Clientes que confían en nosotros</p>
+            <h2 id="clients-title">Tiendas que <span class="hl">ya equipamos</span></h2>
+            <p class="clients-head__lead">Minimarkets, bodegas y supermercados de Lima y provincias ya venden más con nuestros muebles.</p>
+          </div>
+          <dl class="clients-stats">
+            <div><dt>+900</dt><dd>proyectos entregados</dd></div>
+            <div><dt>+15</dt><dd>años fabricando</dd></div>
+          </dl>
+        </div>
+        <div class="logo-marquee">
+          <div class="logo-marquee__track">
+            <ul class="logo-marquee__list">
+              <li class="logo-card"><img src="assets/img/clients/HUALMARKET.png" alt="Hualmarket" width="486" height="189" loading="lazy" decoding="async"></li>
+              <li class="logo-card"><img src="assets/img/clients/LA-ESQUINA-DE-CHANCAY.png" alt="La Esquina de Chancay" width="467" height="286" loading="lazy" decoding="async"></li>
+              <li class="logo-card"><img src="assets/img/clients/MARKET-SARITA.png" alt="Market Sarita" width="466" height="286" loading="lazy" decoding="async"></li>
+              <li class="logo-card"><img src="assets/img/clients/MAXITIENDA.png" alt="Maxitienda" width="476" height="286" loading="lazy" decoding="async"></li>
+              <li class="logo-card"><img src="assets/img/clients/RAISTORE.png" alt="Raistore" width="286" height="286" loading="lazy" decoding="async"></li>
+              <li class="logo-card"><img src="assets/img/clients/TICO-MARKET.png" alt="Tico Market" width="436" height="286" loading="lazy" decoding="async"></li>
+              <li class="logo-card"><img src="assets/img/clients/VICTORIA.png" alt="Victoria" width="486" height="214" loading="lazy" decoding="async"></li>
+            </ul>
+            <ul class="logo-marquee__list" aria-hidden="true">
+              <li class="logo-card"><img src="assets/img/clients/HUALMARKET.png" alt="" width="486" height="189" loading="lazy" decoding="async"></li>
+              <li class="logo-card"><img src="assets/img/clients/LA-ESQUINA-DE-CHANCAY.png" alt="" width="467" height="286" loading="lazy" decoding="async"></li>
+              <li class="logo-card"><img src="assets/img/clients/MARKET-SARITA.png" alt="" width="466" height="286" loading="lazy" decoding="async"></li>
+              <li class="logo-card"><img src="assets/img/clients/MAXITIENDA.png" alt="" width="476" height="286" loading="lazy" decoding="async"></li>
+              <li class="logo-card"><img src="assets/img/clients/RAISTORE.png" alt="" width="286" height="286" loading="lazy" decoding="async"></li>
+              <li class="logo-card"><img src="assets/img/clients/TICO-MARKET.png" alt="" width="436" height="286" loading="lazy" decoding="async"></li>
+              <li class="logo-card"><img src="assets/img/clients/VICTORIA.png" alt="" width="486" height="214" loading="lazy" decoding="async"></li>
+            </ul>
+          </div>
+        </div>
+        <div class="clients-cta reveal">
+          <p><strong>¿Tu tienda es la siguiente?</strong> Te asesoramos sin costo y te enviamos una propuesta en 24 h.</p>
+          <a class="btn btn--amber" href="#cotizar">Cotiza gratis <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
         <!-- <div class="v2-reviews">
           <blockquote class="v2-review">
             <div class="stars" role="img" aria-label="5 de 5 estrellas"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg></div>
@@ -444,7 +719,10 @@
     <!-- <section class="section" id="faq" aria-labelledby="faq-title">
       <div class="container v2-faq-layout">
         <div class="v2-sec-head v2-sec-head--center reveal">
-          <h2 id="faq-title">Preguntas frecuentes</h2>
+          <div class="v2-sec-head__titles">
+            <p class="eyebrow">Resolvemos tus dudas</p>
+            <h2 id="faq-title">Preguntas <span class="hl">frecuentes</span></h2>
+          </div>
         </div>
         <div class="v2-faq-grid">
           <details class="faq__item"><summary>¿Hacen muebles y góndolas a medida?</summary><p>Sí. Revisamos tu plano o visitamos tu local y fabricamos según las medidas, colores y distribución que necesitas.</p></details>
@@ -492,7 +770,11 @@
               <option>Supermercado</option>
               <option>Farmacia</option>
               <option>Ferretería</option>
+              <option>Licorería</option>
+              <option>Frutería / Verdulería</option>
               <option>Tienda de ropa</option>
+              <option>Cosmética</option>
+              <option>Colegio / Empresa</option>
               <option>Restaurante</option>
               <option>Otro</option>
             </select>
